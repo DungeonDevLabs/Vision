@@ -2,7 +2,7 @@
 
 **Português** · [English](privacy)
 
-_Última atualização: 23 de novembro de 2026_
+_Última atualização: 4 de dezembro de 2026_
 
 O Vision é um app de organização financeira pessoal feito por um desenvolvedor independente, a Dungeon Dev Labs. Esta política explica quais dados o app usa e para quê.
 
@@ -43,8 +43,11 @@ Fora a IA e o servidor da casa (opcionais, descritos mais abaixo), o Vision usa 
 
 O Vision pode conversar com uma IA que você escolhe e configura (por exemplo, uma API de nuvem, como Gemini ou OpenAI, ou um modelo na sua rede local, como o Ollama). Você informa o endereço, a chave e o modelo, no formato OpenAI. Está **desligada por padrão**.
 
-- **O que sai do aparelho:** só os tipos de dado que você liberar na engrenagem do chat (gastos, contas fixas, investimentos, empréstimos, financiamentos, renda e baús), e apenas quando você faz uma pergunta no chat ou liga a categorização automática. Sem liberar, o app nem lê esse dado para a IA. Junto vão o texto das suas perguntas e as últimas 20 mensagens da conversa, como contexto. Na primeira pergunta de cada conversa, o começo dela (até 300 caracteres) também vai para a IA, para ela sugerir um apelido.
+- **O que sai do aparelho:** só os tipos de dado que você liberar na engrenagem do chat (gastos, contas fixas, investimentos, empréstimos, financiamentos, renda e baús). No chat e na categorização, apenas quando você faz uma pergunta ou liga a categorização automática; os outros usos estão abaixo. Sem liberar, o app nem lê esse dado para a IA. Junto vão o texto das suas perguntas e as últimas 20 mensagens da conversa, como contexto. Na primeira pergunta de cada conversa, o começo dela (até 300 caracteres) também vai para a IA, para ela sugerir um apelido.
 - **Categorização automática (opcional, exige liberar "Gastos"):** para os lançamentos que ficaram em "Outros", envia só a descrição do lançamento, sem valor, conta ou data. Uma revisão diária envia a descrição e a categoria atual dos lançamentos novos, e só sugere trocas, sem alterar nada sozinha. Se você pedir no chat para revisar categorias, a IA pode trocar as categorias de lançamentos que você não categorizou à mão, e você pode desfazer.
+- **Ler documentos com a IA (opcional, cada um com a própria permissão, desligada por padrão):** em prints e fotos de compra (nota, carrinho, etiqueta), o texto é lido no aparelho e **só esse texto** vai para a IA, nunca a imagem. No financiamento, vai só o texto do contrato que está na caixa (colado ou lido das suas fotos). Em "Entender lançamentos com IA", vai só a frase que o app não entendeu.
+- **Pedidos que você faz (exigem os dados liberados):** "Posso comprar?" envia o item, o valor, totais do seu período e o objetivo do mês; o Raio-X das Sanguessugas envia nomes, valores e situação das cobranças repetidas; "Analisar com IA" num arquivo importado envia os totais e até 150 das maiores linhas (data, descrição e valor), sem a conta nem o nome do arquivo. O relatório semanal, se você ligar, envia os dados liberados no dia e hora escolhidos.
+- **Voz e câmera:** o ditado usa o reconhecimento de voz do Android, e o áudio é tratado pelo serviço de voz do seu aparelho, sob a política dele; o Vision recebe só o texto. A foto da compra é tirada pelo app de câmera, lida no aparelho e apagada em seguida.
 - **Para onde vão:** direto do seu aparelho para o endereço que você informou, sem passar por nós. Dali em diante vale a política de privacidade daquele provedor. O desenvolvedor não recebe esses dados. Endereços `http` sem criptografia só são aceitos na rede local; fora dela, só `https`.
 - **Exportar:** o botão de exportar monta um texto com os dados liberados e abre o menu de compartilhar do Android. O texto vai para o app que você escolher ali; o Vision não o envia sozinho.
 - **Chave e histórico:** a chave da API fica só no seu aparelho. O histórico das conversas também fica só no seu aparelho, em um arquivo privado do app (até 20 conversas, com as últimas 200 mensagens de cada), e não vai para o Google Drive nem para o backup do Android.

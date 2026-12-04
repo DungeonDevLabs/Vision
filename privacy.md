@@ -2,7 +2,7 @@
 
 [Português](privacidade) · **English**
 
-_Last updated: November 23, 2026_
+_Last updated: December 4, 2026_
 
 Vision is a personal finance app made by an independent developer, Dungeon Dev Labs. This policy explains which data the app uses and why.
 
@@ -43,8 +43,11 @@ Apart from the AI and the home server (optional, described below), Vision uses t
 
 Vision can chat with an AI that you choose and configure (for example, a cloud API such as Gemini or OpenAI, or a model on your local network, such as Ollama). You enter the address, key and model, in the OpenAI format. It is **off by default**.
 
-- **What leaves the device:** only the kinds of data you allow in the chat's gear (spending, fixed bills, investments, loans, financings, income and chests), and only when you ask a question in the chat or turn on automatic categorization. Unless you allow it, the app doesn't even read that data for the AI. The text of your questions and the last 20 messages of the conversation go along as context. On the first question of each conversation, the start of it (up to 300 characters) also goes to the AI, so it can suggest a nickname.
+- **What leaves the device:** only the kinds of data you allow in the chat's gear (spending, fixed bills, investments, loans, financings, income and chests). In the chat and in categorization, only when you ask a question or turn on automatic categorization; the other uses are listed below. Unless you allow it, the app doesn't even read that data for the AI. The text of your questions and the last 20 messages of the conversation go along as context. On the first question of each conversation, the start of it (up to 300 characters) also goes to the AI, so it can suggest a nickname.
 - **Automatic categorization (optional, requires allowing "Spending"):** for entries left in "Outros" (Other), it sends only the entry's description, with no amount, account or date. A daily review sends the description and current category of new entries, and only suggests changes, never altering anything by itself. If you ask in the chat to review categories, the AI may change the categories of entries you didn't categorize by hand, and you can undo it.
+- **Reading documents with the AI (optional, each with its own permission, off by default):** for screenshots and photos of purchases (receipt, cart, price tag), the text is read on the device and **only that text** goes to the AI, never the image. For a financing, only the contract text in the box is sent (pasted or read from your photos). With "Understand entries with AI", only the sentence the app didn't understand is sent.
+- **Things you ask for (require the data to be allowed):** "Can I buy?" sends the item, the amount, totals of your period and the monthly goal; the leech x-ray sends names, amounts and status of the recurring charges; "Analyze with AI" on an imported file sends the totals and up to 150 of the largest lines (date, description and amount), without the account or the file name. The weekly report, if you turn it on, sends the allowed data on the day and time you choose.
+- **Voice and camera:** dictation uses Android's speech recognition, and the audio is handled by your device's voice service under its policy; Vision only gets the text. The purchase photo is taken with the camera app, read on the device and then deleted.
 - **Where it goes:** straight from your device to the address you entered, without passing through us. From there, that provider's privacy policy applies. The developer does not receive this data. Unencrypted `http` addresses are only accepted on the local network; elsewhere, only `https`.
 - **Export:** the export button builds a text with the data you allowed and opens Android's share menu. The text goes to the app you pick there; Vision doesn't send it on its own.
 - **Key and history:** the API key stays only on your device. The conversation history also stays only on your device, in a private app file (up to 20 conversations, with the last 200 messages of each), and isn't in Google Drive or Android's backup.
