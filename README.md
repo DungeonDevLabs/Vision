@@ -21,6 +21,7 @@ Personal finance app for Android with a pixel-art dragon that guards your treasu
 | `dialogue.json` / `dialogue.en.json` | Dragon lines (by mood and by screen), the ad goblin's lines, the dragons catalog, achievements and medals, and the help text (`help`) of every screen, in Portuguese and English. The app downloads its language's file at most every 12 h; an invalid file is ignored and the previous one stays. |
 | `banks.json` | How to read each bank's notifications (regex) to log expenses on their own. Same 12 h and same rule for invalid files. |
 | `prints.json` | Extra words for reading screenshots, added to the app's own: `receiptLabels` (a receipt's labels, e.g. "valor pago"), `categories` (names printed over a purchase, never its description), `noise` (a line with it is never a transaction, e.g. "antecipar fatura"), `headings` (a receipt's title, never the description). Plain words, case doesn't matter, up to 60 characters each and 500 in total. Same 12 h and same rule for invalid files. |
+| `videos.json` | Tutorial videos (YouTube links) shown inside the app: `id`, `url`, `titulo`, `tituloEn`, `telas` (screens whose (i) lists the video), `fim` (second where the player closes), `boasVindas` (welcome), `novidade` (announced once). Without the file, or with `{"videos": []}`, no video button appears. Same 12 h and same rule for invalid files. |
 | `sprites/` | The purple dragon and the palette, used to draw the gallery above. |
 | `privacidade.md` / `privacy.md` | Privacy policy (link required by the Play Store). |
 
@@ -94,6 +95,7 @@ App de finanças pessoais para Android com um dragão pixel art que guarda seu t
 | `dialogue.json` / `dialogue.en.json` | Falas do dragão (por humor e por tela), do goblin do anúncio, o catálogo de dragões, conquistas e medalhas, e o texto de ajuda (`help`) de cada tela, em português e inglês. O app baixa o do seu idioma no máximo a cada 12 h; arquivo inválido é ignorado e o anterior continua. |
 | `banks.json` | Como ler as notificações de cada banco (regex) para lançar gastos sozinho. Mesmas 12 h e mesma regra para arquivo inválido. |
 | `prints.json` | Palavras extras para ler prints, somadas às do app: `receiptLabels` (rótulos de comprovante, ex.: "valor pago"), `categories` (nomes impressos acima da compra, nunca a descrição), `noise` (linha com isso nunca é lançamento, ex.: "antecipar fatura"), `headings` (título de comprovante, nunca a descrição). Palavras simples, sem diferença de maiúsculas, até 60 caracteres cada e 500 no total. Mesmas 12 h e mesma regra para arquivo inválido. |
+| `videos.json` | Vídeos tutoriais (links do YouTube) mostrados dentro do app: `id`, `url`, `titulo`, `tituloEn`, `telas` (telas cujo (i) lista o vídeo), `fim` (segundo em que o player fecha), `boasVindas`, `novidade` (avisada uma vez). Sem o arquivo, ou com `{"videos": []}`, nenhum botão de vídeo aparece. Mesmas 12 h e mesma regra para arquivo inválido. |
 | `sprites/` | O dragão roxo e a paleta, usados para desenhar a galeria acima. |
 | `privacidade.md` / `privacy.md` | Política de privacidade (link exigido pela Play Store). |
 

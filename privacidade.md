@@ -2,7 +2,7 @@
 
 **Português** · [English](privacy)
 
-_Última atualização: 4 de dezembro de 2026_
+_Última atualização: 7 de dezembro de 2026_
 
 O Vision é um app de organização financeira pessoal feito por um desenvolvedor independente, a Dungeon Dev Labs. Esta política explica quais dados o app usa e para quê.
 
@@ -61,6 +61,10 @@ Se você ligar e configurar um servidor (por exemplo, um assistente na sua casa)
 - **Resumo:** mês, saldo, gasto do mês, uso dos tetos por categoria e as próximas contas fixas (nome, vencimento e valor; as sensíveis vão sem nome e sem valor).
 - **Quando:** na rotina diária das 6h30, ao abrir o app e quando você altera gastos fixos ou pagamentos.
 - A chave fica só no seu aparelho e não vai para o backup. Para parar, desligue o servidor nos Ajustes. O desenvolvedor não recebe nada disso.
+
+## Vídeos tutoriais (YouTube)
+
+O app baixa do GitHub a lista de vídeos. Um vídeo toca no player incorporado do YouTube, dentro do app: nessa tela o Google pode coletar dados como o endereço IP e informações do aparelho, conforme a [Política de Privacidade do Google](https://policies.google.com/privacy). Nenhum dado financeiro seu é enviado.
 
 ## Anúncios (Google AdMob)
 

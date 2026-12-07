@@ -2,7 +2,7 @@
 
 [Português](privacidade) · **English**
 
-_Last updated: December 4, 2026_
+_Last updated: December 7, 2026_
 
 Vision is a personal finance app made by an independent developer, Dungeon Dev Labs. This policy explains which data the app uses and why.
 
@@ -61,6 +61,10 @@ If you turn on and configure a server (for example, an assistant at home), Visio
 - **Summary:** month, balance, the month's spending, use of the category caps and the next fixed bills (name, due date and amount; sensitive ones go without name or amount).
 - **When:** in the daily 6:30 AM routine, when you open the app and when you change fixed expenses or payments.
 - The key stays only on your device and isn't in the backup. To stop, turn the server off in Settings. The developer receives none of this.
+
+## Tutorial videos (YouTube)
+
+The app downloads the list of videos from GitHub. A video plays in YouTube's embedded player, inside the app: on that screen Google may collect data such as your IP address and device information, under [Google's Privacy Policy](https://policies.google.com/privacy). None of your financial data is sent.
 
 ## Ads (Google AdMob)
 
