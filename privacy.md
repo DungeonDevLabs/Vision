@@ -37,7 +37,7 @@ Apart from the AI and the home server (optional, described below), Vision uses t
 - **News:** public headlines (RSS) from Valor Econômico and Money Times. Tapping a story opens it in your browser, on the source's site.
 - **Mascot lines and dragons:** a public text file on GitHub with the lines and the dragons.
 - **Bank notification templates:** a public file on GitHub (banks.json) that says how to read each bank's notifications.
-- **Community:** public tips from r/VisionDungeon on Reddit. Tapping to post opens Reddit in your browser or its app, under Reddit's privacy rules.
+- **Community and Report:** the app sends nothing. Tapping opens Discord in your browser or its app, under Discord's privacy rules. "Report" copies the app version, Android version and phone model to your clipboard; you decide whether to paste it.
 
 ## AI you configure (optional)
 

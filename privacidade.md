@@ -37,7 +37,7 @@ Fora a IA e o servidor da casa (opcionais, descritos mais abaixo), o Vision usa 
 - **Notícias:** manchetes públicas (RSS) do Valor Econômico e do Money Times. Ao tocar numa notícia, ela abre no seu navegador, no site da fonte.
 - **Falas e dragões do mascote:** um arquivo de texto público no GitHub com as frases e os dragões.
 - **Modelos de notificação dos bancos:** um arquivo público no GitHub (banks.json) que diz como ler as notificações de cada banco.
-- **Comunidade:** as dicas públicas do r/VisionDungeon no Reddit. Ao tocar para postar, o Reddit abre no navegador ou no app dele, com as regras de privacidade do Reddit.
+- **Comunidade e Reportar:** o app não envia nada. Ao tocar, o Discord abre no navegador ou no app dele, com as regras de privacidade do Discord. "Reportar" copia para a área de transferência a versão do app, a do Android e o modelo do aparelho; você decide se cola.
 
 ## IA que você configura (opcional)
 

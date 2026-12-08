@@ -22,6 +22,7 @@
       "Shall we pay it before the interest?"
     ]
   },
+  "discord": "https://discord.gg/qxVCJEMpUJ",
   "goblin": [
     "I just hold the sign.",
     "Goblins pay bills too.",
@@ -90,7 +91,7 @@
       "Good news is low inflation and a high CDI."
     ],
     "community": [
-      "Found a bug? Tell me on r/VisionDungeon.",
+      "Found a bug? Tell me on the Vision Discord.",
       "Got an idea for a dragon skin? I want to see it!",
       "Community tips show up down here."
     ],
@@ -513,7 +514,7 @@
     "AMORTIZATION": "Simulate a financing or loan with Price (fixed installment) or SAC (installment that drops). The rate can be per month, nominal per year (as in contracts) or effective per year.\n\nAdd an extra every month and/or a one-time extra in one month (bonus…) to see how many months less and how much interest you save. \"Pay it down or let it earn?\" compares, spending the same per month, with investing the extra in your chests.\n\nTerms:\n• Price: equal installments from start to end.\n• SAC: installments that start bigger and keep dropping.\n• Paying down: an extra that goes straight to the debt.",
     "SPLIT": "Split a bill among friends, with an optional service fee and adjustments per person. The app writes the message for the group with your Pix key (in Settings) and can turn each part into a loan to remember who still has to pay.",
     "NEWS": "Finance headlines (Valor and Money Times, in Portuguese). \"Relevant\" sorts the last week by what affects your pocket the most: Selic, CDI, savings, income tax, inflation… \"Recent\" shows everything by date. Tap to read on the site.",
-    "COMMUNITY": "r/VisionDungeon on Reddit is the place to report bugs, suggest ideas and dragon skins, and swap tips. Posts with the flair \"📈 Dicas de Economia / Rendimentos\" show up here.",
+    "COMMUNITY": "On the Vision Discord you report problems, suggest ideas and dragon skins, ask questions and swap tips. The Report button copies the app version and phone model for you to paste into your report.",
     "SETTINGS": "• Your dragon: choose which one guards the treasure; new ones come with achievements or a short video.\n• Spending tracker, fingerprint/PIN on open, daily notification time and reminders.\n• Backup: automatic to your Google Drive or to a file, to take to another device.",
     "ACHIEVEMENTS": "Medals you earn saving and making the treasure grow: net worth, yield, months in a row saving, emergency fund, goals reached and more. Each one has a metal, and the next one shows at the top.\n\nTerms:\n• Cost of living: fixed expenses plus the average of your spending in the last 3 months.\n• Financial freedom: how much of the cost of living the chests' yield already pays.\n• Reserve: how many months of the cost of living the emergency chest covers.",
     "MONTH_REPORT": "The summary of a period (from payday to the day before the next): expected income, fixed expenses paid, other spending, how much went into the chests and how much the treasure earned, against the previous month. The chart shows where the spending went. \"Share summary\" sends it to whoever you like. The Wizard's weekly reports of that period are listed there: tap to read.",
